@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        /* 这是一些简单的样式，让你的网页更好看 */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 500px;
+        }
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+        }
+        h1 { margin: 0.5rem 0; color: #1a1a1a; }
+        p { color: #666; line-height: 1.6; }
+        .social-links a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #0366d6;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 你可以把你的照片放在文件夹里，然后把 src="你的照片名.jpg" -->
+        <img src="https://via.placeholder.com/150" alt="个人头像">
+        <h1>你好，我是[你的名字]</h1>
+        <p>这里是我的个人主页，目前还在建设中...</p>
+        <p>我是一名[你的职业，如：设计师/程序员/学生]，对[你的兴趣]充满热情。</p>
+
+        <div class="social-links">
+            <!-- 在这里添加你的其他链接 -->
+            <a href="mailto:你的邮箱@example.com">邮箱</a>
+            <a href="https://github.com/你的GitHub用户名" target="_blank">GitHub</a>
+        </div>
+    </div>
+</body>
+</html>
